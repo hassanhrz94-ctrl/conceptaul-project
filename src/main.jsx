@@ -8,6 +8,7 @@ import InstalledApp from './pages/homepage/installedApps/InstalledApp.jsx';
 import Apps from './pages/homepage/apps/Apps.jsx';
 import ErrorPage from './pages/homepage/ErorPage/ErrorPage.jsx';
 import Homepage from './pages/homepage/Homepage.jsx';
+import AppDetails from './appDetails/AppDetails.jsx';
 
 const router = createBrowserRouter([
   {
@@ -32,6 +33,11 @@ const router = createBrowserRouter([
       path : "/installedApps",
       element:<InstalledApp/> ,
     } ,
+  {
+    path:"/apps/:id",
+    element:<AppDetails/>,
+    loader:()=> fetch("/data.json"),
+  }
 
 
     ],
