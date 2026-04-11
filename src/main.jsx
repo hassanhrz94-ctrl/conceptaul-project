@@ -7,6 +7,7 @@ import RootLayout from './Layout/RootLayout.jsx';
 import InstalledApp from './pages/homepage/installedApps/InstalledApp.jsx';
 import Apps from './pages/homepage/apps/Apps.jsx';
 import ErrorPage from './pages/homepage/ErorPage/ErrorPage.jsx';
+import Homepage from './pages/homepage/Homepage.jsx';
 
 const router = createBrowserRouter([
   {
@@ -15,13 +16,16 @@ const router = createBrowserRouter([
     children : [{
   // path :"/",
   index : true ,
-  element : <h3> homepage</h3> ,
+  element : <Homepage/> ,
+  loader: ()=> fetch("/data.json"),
 
     },
     {
       path : "/apps",
       element : <Apps/> ,
+      
     } ,
+
     {
       path : "/installedApps",
       element:<InstalledApp/> ,
