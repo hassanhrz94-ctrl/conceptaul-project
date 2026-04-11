@@ -11,9 +11,9 @@ const AppCard = ({data}) => {
           <img
             src={data.image}
             alt=""
-            className="" />
+            className="h-[200px] w-[200px]" />
         </figure>
-        <div className="card-body items-center text-center  gap-1">
+        <div className="card-body items-center text-center gap-1">
           <h2 className="card-title">{data.title}</h2>
           <div className='flex justify-between gap-40'>
               <span className='bg-green-100 text-green-500 flex'>

@@ -23,6 +23,8 @@ const router = createBrowserRouter([
     {
       path : "/apps",
       element : <Apps/> ,
+      loader: ()=> fetch("/data.json"),
+
       
     } ,
 
